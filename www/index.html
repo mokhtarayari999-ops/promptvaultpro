@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>PromptVault Pro</title>
+<style>
+*{box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif}
+body{margin:0;background:#090A0F;color:#F8FAFC;padding-bottom:85px}
+.hdr{background:#0D0F17;padding:15px 16px;border-bottom:1px solid #1E2235;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10}
+.hdr h1{margin:0;font-size:18px;background:linear-gradient(90deg,#A855F7,#38BDF8);-webkit-background-clip:text;-webkit-text-fill-color:transparent;font-weight:900}
+.bdg{background:#A855F722;color:#C084FC;font-size:11px;padding:3px 8px;border-radius:6px;font-weight:700}
+.wrap{padding:16px}.ttl{font-size:20px;font-weight:700;margin-bottom:4px}.sub{font-size:13px;color:#94A3B8;margin-bottom:14px}
+.card{background:#121520;border:1px solid #1E2438;border-radius:12px;padding:15px;margin-bottom:12px}
+.tag{background:#38BDF822;color:#38BDF8;padding:3px 8px;border-radius:6px;font-size:11px;font-weight:700;display:inline-block;margin-bottom:6px}
+.ptxt{background:#090A0F;border:1px solid #1E2438;padding:10px;border-radius:8px;font-size:13px;color:#CBD5E1;line-height:1.5;margin:8px 0;font-family:monospace}
+input,textarea,select{width:100%;background:#090A0F;border:1px solid #2A314A;color:#fff;padding:12px;border-radius:10px;font-size:14px;margin-bottom:12px;outline:none}
+.btn{width:100%;background:linear-gradient(135deg,#A855F7,#38BDF8);color:#fff;border:none;padding:12px;border-radius:10px;font-size:14px;font-weight:700;cursor:pointer}
+.btn-sm{padding:8px 12px;font-size:12px;width:auto;display:inline-block}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#0D0F17;border-top:1px solid #1E2235;display:flex;padding:10px 0;z-index:99}
+.ni{flex:1;text-align:center;color:#64748B;font-size:11px;cursor:pointer;font-weight:600}.ni.on{color:#C084FC}.nic{font-size:19px;display:block;margin-bottom:2px}
+</style>
+</head>
+<body>
+<div class="hdr"><h1>PROMPTVAULT PRO ✨</h1><span class="bdg">AI STUDIO</span></div>
+<div id="app" class="wrap"></div>
+<div class="nav">
+  <div class="ni on" onclick="go('lib',this)"><span class="nic">📚</span>Pro Library</div>
+  <div class="ni" onclick="go('gen',this)"><span class="nic">⚡</span>Builder</div>
+  <div class="ni" onclick="go('saved',this)"><span class="nic">💾</span>My Vault</div>
+  <div class="ni" onclick="go('tips',this)"><span class="nic">🧠</span>Frameworks</div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
